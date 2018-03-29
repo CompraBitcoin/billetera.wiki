@@ -1,6 +1,6 @@
 Welcome to the billetera CompraBitcoin.Online wiki!
 
-www.wallet.comprabitcoin.online
+wallet.comprabitcoin.online
 
 Update 2.0
 
